@@ -1,0 +1,16 @@
+{
+  "name": "calefon",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.ts",
+  "scripts": {
+    "start": "if [ -f .env ]; then node --env-file=.env index.ts; else node index.ts; fi"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "openai": "^6.34.0"
+  }
+}
